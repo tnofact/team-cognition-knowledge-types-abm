@@ -40,7 +40,7 @@ model_parameters <- function(
   decode_fidelity = 0.85,            # probability that a transmitted value is received
 
   # Interpretation and response
-  softmax_temperature = 6.7,         # temperature tau of the situation representation
+  softmax_temperature = 6.7,         # inverse temperature tau of the situation representation
   alpha = 0.50,                      # weight on observation evidence
   gamma_r = 0.50,                    # weight on response evidence (only with plannability)
   kappa = 1.7,                       # sharpening of the representation when constructing a response

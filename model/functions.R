@@ -1,5 +1,5 @@
-# Helper functions. cos_similarity, soft_max and encode are adapted from SiRJ
-# (Grand, 2020; https://github.com/grandjam/SiRJ).
+# Helper functions. cos_similarity, and encode are adapted from SiRJ
+# (Grand, 2020;JAP)
 
 # Cosine similarity between a probe and each row of a matrix
 cos_similarity <- function(mem_mat, probe) {
